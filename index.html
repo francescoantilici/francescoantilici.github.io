@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francesco Antilici</title>
+  <meta name="description" content="Francesco Antilici is a philosopher of cognitive science. Lecturer in Philosophy at the University of Lincoln and Honorary Research Associate at the Hang Seng Centre for Cognitive Studies, University of Sheffield. Research on folk psychology, epistemology, and philosophy of mind." />
+  <!-- Update this to your final domain once purchased, e.g. https://francescoantilici.com/ -->
+  <link rel="canonical" href="https://francescoantilici.com/" />
+  <meta property="og:title" content="Francesco Antilici" />
+  <meta property="og:description" content="Philosopher of cognitive science. Research on folk psychology, epistemology, and philosophy of mind." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://francescoantilici.com/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Francesco Antilici",
+    "url": "https://francescoantilici.com/",
+    "jobTitle": "Lecturer in Philosophy",
+    "affiliation": [
+      { "@type": "CollegeOrUniversity", "name": "University of Lincoln" },
+      { "@type": "Organization", "name": "Hang Seng Centre for Cognitive Studies, University of Sheffield" }
+    ],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sheffield" },
+    "sameAs": [
+      "https://scholar.google.com/citations?user=u88vNgsAAAAJ&hl=en",
+      "https://philpeople.org/profiles/francesco-antilici",
+      "https://www.researchgate.net/profile/Francesco-Antilici-2",
+      "https://sheffield.academia.edu/FrancescoAntilici"
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:       #1c1c1e;
+      --ink-light: #5f5f66;
+      --rule:      #ddd9d1;
+      --bg:        #faf9f7;
+      --accent:    #3b5268;
+      --serif:     'EB Garamond', Georgia, serif;
+      --sans:      'Inter', system-ui, -apple-system, sans-serif;
+      --measure:   min(1180px, 74vw);
+    }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: clamp(18px, 1.1vw + 12px, 22px);
+      font-weight: 300;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 1.5rem;
+    }
+
+    /* ─────────────  Header  ───────────── */
+    header.site-header {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 3rem 0 1.4rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1.5rem 2rem;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .site-name {
+      font-family: var(--serif);
+      font-size: 2.3rem;
+      font-weight: 600;
+      font-variant: small-caps;
+      letter-spacing: 0.03em;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.6rem;
+    }
+
+    nav a {
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      text-decoration: none;
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+
+    nav a:hover { color: var(--ink); }
+
+    nav a.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* ─────────────  Main  ───────────── */
+    main {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 3rem 0 6rem;
+    }
+
+    .page-section { display: none; }
+    .page-section.active { display: block; animation: fade 0.25s ease; }
+
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page-section.active { animation: none; }
+    }
+
+    p { margin-bottom: 1.1rem; }
+    p:last-child { margin-bottom: 0; }
+
+    a { color: var(--accent); }
+
+    /* ─────────────  Home  ───────────── */
+    .intro {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .intro img {
+      width: 290px;
+      height: 387px;
+      border-radius: 6px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    /* ─────────────  Headings  ───────────── */
+    /* Group label, e.g. "Publications" — structural, sans, uppercase: level 1 */
+    .group-heading {
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin: 3.2rem 0 1.1rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* Subsection label, e.g. "Journal Articles" — structural, sans, uppercase: level 2, nested under group */
+    .subsection-heading {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      margin: 2rem 0 0.5rem;
+    }
+
+    .group-heading + .subsection-heading { margin-top: 0; }
+
+    .subsection-heading a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    .subsection-heading a:hover {
+      border-bottom-color: currentColor;
+    }
+
+    /* ─────────────  Publications  ───────────── */
+    .pub-list, .teaching-list { list-style: none; }
+
+    .pub-item {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .pub-title {
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      font-weight: 500;
+      line-height: 1.35;
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-meta {
+      font-size: 0.92rem;
+      color: var(--ink-light);
+      margin-bottom: 0;
+    }
+
+    .pub-links {
+      margin-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .pub-badge {
+      font-size: 0.7rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.7rem;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      color: var(--ink-light);
+      text-decoration: none;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .pub-badge:hover { border-color: var(--accent); color: var(--accent); }
+
+    .email-reveal {
+      font-family: inherit;
+      background: none;
+      cursor: pointer;
+    }
+
+    #email-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    #email-wrap a {
+      font-size: 0.97rem;
+    }
+
+    .copy-btn {
+      font-family: var(--sans);
+      background: none;
+      cursor: pointer;
+    }
+
+    /* Abstract accordion */
+    details.pub-abstract { margin-top: 0.6rem; }
+
+    details.pub-abstract summary {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.7rem;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      color: var(--ink-light);
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    details.pub-abstract summary::-webkit-details-marker { display: none; }
+
+    details.pub-abstract summary::after {
+      content: " +";
+      font-weight: 500;
+    }
+
+    details.pub-abstract[open] summary::after { content: " \2212"; }
+
+    details.pub-abstract summary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    details.pub-abstract .abstract-body {
+      margin-top: 0.9rem;
+      padding-left: 1rem;
+      border-left: 2px solid var(--rule);
+      font-size: 0.92rem;
+      line-height: 1.68;
+      color: var(--ink-light);
+    }
+
+    details.pub-abstract .abstract-body p { margin-bottom: 0; }
+
+    /* ─────────────  Teaching  ───────────── */
+    .teaching-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.5rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .teaching-course {
+      font-size: 1.05rem;
+      font-weight: 400;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .teaching-meta {
+      font-size: 0.85rem;
+      color: var(--ink-light);
+      text-align: right;
+      white-space: nowrap;
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    /* ─────────────  Contact  ───────────── */
+    .contact-label {
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-block { margin-bottom: 2.2rem; }
+
+    /* ─────────────  Responsive  ───────────── */
+    @media (max-width: 640px) {
+      body { font-size: 17px; padding: 0 1.25rem; }
+
+      header.site-header {
+        padding: 2.2rem 0 1.1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .site-name { font-size: 1.7rem; }
+
+      nav { gap: 0.4rem 1.2rem; }
+
+      main { padding: 2.2rem 0 4rem; }
+
+      .intro {
+        grid-template-columns: 1fr;
+        gap: 1.6rem;
+      }
+
+      .intro img { width: 180px; height: 240px; }
+
+
+      .teaching-item {
+        flex-direction: column;
+        gap: 0.15rem;
+      }
+
+      .teaching-meta {
+        text-align: left;
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <span class="site-name">Francesco Antilici</span>
+    <nav>
+      <a href="#home"         id="nav-home"         class="active">Home</a>
+      <a href="#research"     id="nav-research"     >Research</a>
+      <a href="#teaching"     id="nav-teaching"     >Teaching</a>
+      <a href="#contact"      id="nav-contact"      >Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="page-section active" id="sec-home">
+      <div class="intro">
+        <img src="photo.jpg" alt="Francesco Antilici" />
+        <div>
+          <p>
+            I am a philosopher of cognitive science interested in
+            how the mind works and how it relates to the body. My research has appeared in
+            peer-reviewed journals including <em>Philosophical Studies</em>, <em>Synthese</em>,
+            and <em>Mind &amp; Language</em>.
+          </p>
+          <p>
+            I am currently a temporary Lecturer in Philosophy at the <a href="https://www.lincoln.ac.uk/" target="_blank" rel="noopener noreferrer">University of Lincoln</a> and an
+            Honorary Research Associate at the <a href="https://www.hangsengcognitivestudies.com/" target="_blank" rel="noopener noreferrer">Hang Seng Centre for Cognitive Studies</a> in Sheffield.
+            In the past, I held teaching positions at the Universities of <a href="https://www.birmingham.ac.uk/" target="_blank" rel="noopener noreferrer">Birmingham</a> and <a href="https://www.sheffield.ac.uk/" target="_blank" rel="noopener noreferrer">Sheffield</a>.
+            I completed my PhD at the University of Sheffield in 2018, supervised by Stephen
+            Laurence and George Botterill.
+          </p>
+        </div>
+      </div>
+      </section>
+
+    <!-- RESEARCH -->
+    <section class="page-section" id="sec-research">
+      <p>
+        Most of my published research investigates folk psychology — our everyday capacity to
+        attribute beliefs, desires, and other mental states — across the human life span and in
+        non-human animals. I ask what empirical findings on this topic can tell us about
+        longstanding philosophical debates, such as empiricism versus rationalism, the modularity
+        of mind, or the analysis of knowledge. Most of this work is theoretical, but I have also
+        been involved in experimental research with the
+        <a href="https://infantcognition.web.illinois.edu/" target="_blank" rel="noopener noreferrer">infant cognition lab at UIUC</a>.
+      </p>
+      <p>
+        More recently, I have been thinking about questions in the philosophy of mind and
+        medicine, including multiple realisation and the relationship between psychiatry and
+        neurology as disciplines. I am interested more broadly in the mind's relation to the
+        body, and in philosophical questions about the self, consciousness, intentionality, and
+        mental illness.
+      </p>
+
+      <p class="group-heading">Publications</p>
+
+      <p class="subsection-heading">Journal Articles</p>
+      <ul class="pub-list">
+
+        <li class="pub-item">
+          <p class="pub-title">Attributing belief is not harder than attributing knowledge</p>
+          <p class="pub-meta"><em>Synthese</em>, 207, 174, 2026.</p>
+          <div class="pub-links">
+            <a class="pub-badge" href="https://doi.org/10.1007/s11229-026-05572-3" target="_blank" rel="noopener noreferrer">Published</a>
+            <a class="pub-badge" href="https://philarchive.org/archive/ANTABI-3" target="_blank" rel="noopener noreferrer">Preprint</a>
+          </div>
+          <details class="pub-abstract">
+            <summary>Abstract</summary>
+            <div class="abstract-body"><p>Several philosophers and cognitive scientists have recently argued that belief-attribution is slower, less efficient, and less automatic than knowledge-attribution. Although many findings initially appear to support this hypothesis, I argue that this impression dissolves under closer scrutiny, revealing contrary evidence and plausible alternative explanations. Specifically, I argue that the data are more consistent with a competing view—the modularity theory—according to which the mentalising system can support fast and efficient belief-attribution, though it can also interact with executive functions to enable more flexible forms of mentalising. While there is ongoing debate about which forms of belief-attribution are efficient and which are effortful, there is currently no compelling evidence that attributing beliefs is harder than attributing knowledge.</p></div>
+          </details>
+        </li>
+
+        <li class="pub-item">
+          <p class="pub-title">Knowledge before belief in nonhuman primates: A Rebuttal</p>
+          <p class="pub-meta">With Y. Mei. <em>Mind &amp; Language</em>, 41(2), 202–222, 2026.</p>
+          <div class="pub-links">
+            <a class="pub-badge" href="https://doi.org/10.1111/mila.70002" target="_blank" rel="noopener noreferrer">Published</a>
+          </div>
+          <details class="pub-abstract">
+            <summary>Abstract</summary>
+            <div class="abstract-body"><p>Several scientists and philosophers have argued that knowledge is more basic than belief, partly by appeal to evidence that non-human primates attribute the former but not the latter. We re-examine this evidence and argue that it is, in fact, more consistent with the presence of belief-attribution than its absence. We also highlight the benefits of belief-attribution and cast doubt on its alleged costs. While further research is needed to settle the debate, we recommend an attitude of cautious optimism: The understanding of the mind our close relatives possess may be more like ours than previously assumed.</p></div>
+          </details>
+        </li>
+
+        <li class="pub-item">
+          <p class="pub-title">Knowledge first: The argument from development</p>
+          <p class="pub-meta"><em>Synthese</em>, 204, 160, 2024.</p>
+          <div class="pub-links">
+            <a class="pub-badge" href="https://doi.org/10.1007/s11229-024-04809-3" target="_blank" rel="noopener noreferrer">Published</a>
+            <a class="pub-badge" href="https://philarchive.org/archive/ANTKFT" target="_blank" rel="noopener noreferrer">Preprint</a>
+          </div>
+          <details class="pub-abstract">
+            <summary>Abstract</summary>
+            <div class="abstract-body"><p>The traditional approach to the analysis of knowledge sees it as a true belief meeting further conditions. I discuss an empirical challenge to this traditional approach, which I call the argument from development. Briefly, the argument is that belief cannot be conceptually prior to knowledge because children acquire the concept of knowledge first. Several prominent scientists and philosophers have argued that this latter claim is supported by many findings with infants and young children. Here, I defend the traditional approach by raising three challenges to the argument from development: the competence-performance challenge, the double-standard challenge, and the underdetermination challenge. I conclude that the developmental data are fully compatible with children acquiring the concept of belief first. In closing, I also argue that further research is needed to investigate when children acquire a concept of knowledge.</p></div>
+          </details>
+        </li>
+
+        <li class="pub-item">
+          <p class="pub-title">A new rationalist account of the development of false-belief understanding</p>
+          <p class="pub-meta"><em>Philosophical Studies</em>, 180, 2847–2870, 2023.</p>
+          <div class="pub-links">
+            <a class="pub-badge" href="https://doi.org/10.1007/s11098-023-01986-8" target="_blank" rel="noopener noreferrer">Published</a>
+            <a class="pub-badge" href="https://philarchive.org/archive/ANTANR" target="_blank" rel="noopener noreferrer">Preprint</a>
+          </div>
+          <details class="pub-abstract">
+            <summary>Abstract</summary>
+            <div class="abstract-body"><p>Rationalist accounts of the development of folk psychology maintain that the acquisition of this capacity is aided by special-purpose mechanisms rich in innate structure. Rationalists have typically maintained that false-belief understanding (FBU) emerges very early on, before the age of two. To explain why young children nonetheless fail the false-belief task, rationalists have suggested that they may have troubles expressing their FBU. Here I do two things. First, I argue that extant proposals about what might prevent children from expressing their FBU cannot explain some of the relevant data. Second, I put forward a new rationalist proposal, the processing-time account, according to which young children fail because they cannot carry out all the required processing in the time available. I argue that the processing-time account overcomes the challenges extant rationalist accounts face while being compatible with the evidence in their support, thereby providing a compelling explanation of the development of FBU.</p></div>
+          </details>
+        </li>
+
+      </ul>
+
+      <p class="subsection-heading">Book Chapters</p>
+      <ul class="pub-list">
+
+        <li class="pub-item">
+          <p class="pub-title">False-Belief Understanding in Infants and Toddlers</p>
+          <p class="pub-meta">
+            With R. Scott &amp; R. Baillargeon. Forthcoming in A. Marchetti &amp; D. Massaro (eds.),
+            <em>Theory of Mind: From Evolution to Artificial Intelligence</em>, Cambridge University Press.
+          </p>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- TEACHING -->
+    <section class="page-section" id="sec-teaching">
+      <p>
+        I have taught a wide range of topics across undergraduate and postgraduate levels at
+        the Universities of Birmingham and Sheffield.
+      </p>
+
+      <p class="group-heading">List of Modules Taught</p>
+
+      <p class="subsection-heading">University of Birmingham</p>
+      <ul class="teaching-list">
+        <li class="teaching-item">
+          <p class="teaching-course">Bioethics</p>
+          <p class="teaching-meta">MA · Co-convenor · 2022/23</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Global Bioethics</p>
+          <p class="teaching-meta">Year 3 · Sole convenor · 2019/20</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy and Mental Health</p>
+          <p class="teaching-meta">MA · Co-convenor · 2020/21, 2021/22</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy of Cognitive Science</p>
+          <p class="teaching-meta">MA · Sole convenor · 2019/20</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy of Health and Happiness</p>
+          <p class="teaching-meta">MA · Sole convenor · 2019/20</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy of Mental Health</p>
+          <p class="teaching-meta">Year 2 · Co-convenor · 2020/21, 2021/22</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy of Mind and Cognitive Science</p>
+          <p class="teaching-meta">MA · Co-convenor · 2021/22, 2022/23</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy of Mind and Language</p>
+          <p class="teaching-meta">Year 2 · Co-convenor · 2021/22, 2022/23</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Problems of Philosophy A</p>
+          <p class="teaching-meta">Year 1 · Module leader · 2022/23</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Problems of Philosophy B</p>
+          <p class="teaching-meta">Year 1 · Co-convenor · 2020/21, 2021/22</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Reason and Belief</p>
+          <p class="teaching-meta">Year 3 · Co-convenor · 2020/21, 2021/22; Sole convenor · 2022/23</p>
+        </li>
+      
+      </ul>
+
+      <p class="subsection-heading">University of Sheffield</p>
+      <ul class="teaching-list">
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophical Problems I: The Nature of Consciousness</p>
+          <p class="teaching-meta">MA &amp; Year 3 · Co-convenor · 2015/16</p>
+        </li>
+        <li class="teaching-item">
+          <p class="teaching-course">Philosophy of Education</p>
+          <p class="teaching-meta">Year 2 · Sole convenor · 2018/19</p>
+        </li>
+      
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page-section" id="sec-contact">
+      <p style="margin-bottom:2.4rem">
+        Get in touch if you have questions about my teaching or research.
+      </p>
+
+      <div class="contact-block">
+        <p class="contact-label">Email</p>
+        <p id="email-wrap">
+          <button type="button" class="pub-badge" id="email-reveal" onclick="revealEmail()">Show email</button>
+        </p>
+      </div>
+
+      <div class="contact-block">
+        <p class="contact-label">Profiles</p>
+        <div class="pub-links">
+          <a class="pub-badge" href="https://scholar.google.com/citations?user=u88vNgsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a class="pub-badge" href="https://philpeople.org/profiles/francesco-antilici" target="_blank" rel="noopener noreferrer">PhilPapers</a>
+          <a class="pub-badge" href="https://www.researchgate.net/profile/Francesco-Antilici-2" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+          <a class="pub-badge" href="https://sheffield.academia.edu/FrancescoAntilici" target="_blank" rel="noopener noreferrer">Academia</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const sections = ['home','research','teaching','contact'];
+
+    function showSection(id) {
+      if (!sections.includes(id)) id = 'home';
+      sections.forEach(s => {
+        document.getElementById('sec-' + s).classList.toggle('active', s === id);
+        document.getElementById('nav-' + s).classList.toggle('active', s === id);
+      });
+      window.scrollTo(0, 0);
+    }
+
+    function routeFromHash() {
+      showSection(location.hash.replace('#',''));
+    }
+
+    window.addEventListener('hashchange', routeFromHash);
+    routeFromHash();
+
+    // Email is assembled at click time from character codes, so the
+    // address never appears as plain text in the page source.
+    function revealEmail() {
+      var codes = [102,114,97,110,99,101,115,99,111,46,97,110,116,105,108,105,99,105,64,103,109,97,105,108,46,99,111,109];
+      var email = String.fromCharCode.apply(null, codes);
+      var wrap = document.getElementById('email-wrap');
+      wrap.innerHTML =
+        '<a href="mailto:' + email + '">' + email + '</a>' +
+        '<button type="button" class="pub-badge copy-btn" id="email-copy-btn">Copy</button>';
+      document.getElementById('email-copy-btn').onclick = function () {
+        var btn = this;
+        navigator.clipboard.writeText(email).then(function () {
+          var original = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(function () { btn.textContent = original; }, 1200);
+        });
+      };
+    }
+  </script>
+
+</body>
+</html>
